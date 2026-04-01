@@ -56,7 +56,7 @@ Eficiência: Uso de operadores bitwise (>> e |) para leitura e escrita ultra-rá
 
 ---
 
-##✨ Funcionalidades Principais
+## ✨ Funcionalidades Principais
 📂 Navegação Dinâmica: Movimentação fluida entre diretórios usando os comandos entrar <nome> ou entrar ...
 
 📝 Edição de Blocos: Capacidade de escrita e leitura de dados diretamente nos setores do disco simulado.
@@ -65,7 +65,7 @@ Eficiência: Uso de operadores bitwise (>> e |) para leitura e escrita ultra-rá
 
 💾 Análise de Hardware: Comando mapa para diagnóstico visual da fragmentação e ocupação do disco em tempo real.
 
-##👨‍💻 Autor
+## 👨‍💻 Autor
 Márcio Mateus Estudante de Análise e Desenvolvimento de Sistemas
 
 "Simplicidade é o último grau de sofisticação."
